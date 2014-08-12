@@ -6,8 +6,8 @@ This is a list of RDF verbs used in the CITE/CTS Infrastructure, as developed fo
 
 | Verb | Comment|
 |------|--------|
-| http://www.w3.org/1999/02/22-rdf-syntax-ns#label | Every `ttl` subject should have an `rdf:lable`  |
-| http://www.w3.org/1999/02/22-rdf-syntax-ns#type | How are we using this? |
+| http://www.w3.org/1999/02/22-rdf-syntax-ns#label | Every `ttl` subject should have an `rdf:label`  |
+| http://www.w3.org/1999/02/22-rdf-syntax-ns#type | Every `ttl` subject should have an `rdf:type` |
 
 ## DC Namespace
 
