@@ -25,9 +25,12 @@ This is a list of RDF verbs used in the CITE/CTS Infrastructure, as developed fo
 
 ## OWL Namespace
 
-| Full URI | Verb | Comment|
-|------|--------|--------|
+| Full URI | Verb | Comment|  
+|  ------	| ------	| ------	|  
 | http://www.w3.org/2002/07/owl#sameAs     |   **sameAs** | Used in equating citations of analytical exemplars with (possibly sub-referenced) URNs in the source version    |
+
+
+
 
 
 
