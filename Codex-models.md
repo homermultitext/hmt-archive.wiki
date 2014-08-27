@@ -3,6 +3,8 @@
 
 ### Currently findable in mss.status app
 
+(I.e., codex model complete, and lines of Iliad indexed to model):
+
 - √ Ven. A
 - Ven. B
 - Marciana 841
@@ -10,6 +12,8 @@
 
 
 ### Codex models in hmt-archive
+
+Codex model complete, Iliad lines not yet indexed:
 
 - Omega 1.12
 - Bodmer 85
