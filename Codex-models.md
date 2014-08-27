@@ -3,7 +3,7 @@
 | Codex | Model verified |  Lines indexed |  Expected release |  
 |  ------	| ------	| ------	| ------	|  
 | Ven.A. | yes | all |  2014-2 |
-| Ven.B. | unverified | all |  2014-2 | 
+| Ven.B. | yes | all |  2014-2 | 
 | Marciana 841 | unverified | all |   2014-2 |
 | Esc. Υ 1.1 | unverified  | through 11 |   2014-2 (through 11), 2014-3 (all) |
 | Esc. Ω 1.12  |unverified | none |   2015-1 |
