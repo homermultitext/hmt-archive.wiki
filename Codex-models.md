@@ -1,7 +1,7 @@
 ## Status of work on codex models
 
-| Codex | Model verified |  Lines indexed |  Expected release |
-|  ------	| ------	| ------	|  | ------	|  
+| Codex | Model verified |  Lines indexed |  Expected release |  
+|  ------	| ------	| ------	| ------	|  
 | Ven.A. | yes | all |  2014-2 |
 | Ven.B. | unverified | all |  2014-2 | 
 | Marciana 841 | unverified | all |   2014-2 |
@@ -9,5 +9,3 @@
 | Esc. Ω 1.12  |unverified | none |   2015-1 |
 | Geneva 44 | no model | none |   2015-1 |
 | Leiden VGF 64 | no model | none |   2015-2 |
-
-
