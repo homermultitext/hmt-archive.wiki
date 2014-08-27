@@ -1,25 +1,13 @@
-## Codex models we need to verify prior to 2014-2
+## Status of work on codex models
+
+| Codex | Model verified |  Lines indexed |  
+|  ------	| ------	| ------	|  
+| Ven.A. | yes | all |  
+| Ven.B. | unverified | all |  
+| Marciana 841 | unverified | all |  
+| Esc. Υ 1.1 | unverified  | through 11 |  
+| Esc. Ω 1.12  |unverified | none |  
+| Geneva 44 | no model | none |  
+| Leiden VGF 64 | no model | none |  
 
 
-### Currently findable in mss.status app
-
-(I.e., codex model complete, and lines of Iliad indexed to model):
-
-- √ Ven. A
-- Ven. B
-- Marciana 841
-- Upsilon 1.1
-
-
-### Codex models in hmt-archive
-
-Codex model complete, Iliad lines not yet indexed:
-
-- Omega 1.12
-- Bodmer 85
-
-
-### No codex model yet
-
-- Geneva 44
-- Leiden VGF 64
