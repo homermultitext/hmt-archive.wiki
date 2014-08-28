@@ -41,7 +41,20 @@ Check for front and back matter in
 ## Editing texts
 
 In addition to editing new material, the following material needs to be validated
-against current standards:
+against current standards.
 
-- work on Esc. Υ 1.1, *Iliad* 2-3
-- work on Venetus A, *Iliad* 1-9
+Immediate pass:
+
+- revision of *Iliad* edition of Venetus A, *Iliad* 6
+
+- add personal and place name tags to Venetus A *Iliad* texts of
+    - *Iliad* 1
+    - *Iliad* 2
+    - *Iliad* 3
+    - *Iliad* 5
+
+
+Run current Mom against:
+
+- all work on Venetus A, *Iliad* 1-9
+- all work on Esc. Υ 1.1, *Iliad* 2-3
