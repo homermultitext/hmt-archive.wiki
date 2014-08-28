@@ -54,7 +54,7 @@ Immediate pass:
     - *Iliad* 5
 
 
-Run current Mom against:
+Run current HMT-MOM validation against:
 
 - all work on Venetus A, *Iliad* 1-9
 - all work on Esc. Υ 1.1, *Iliad* 2-3
