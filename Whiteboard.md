@@ -47,7 +47,7 @@ against current standards.
 
 Immediate pass:
 
-- revision of *Iliad* edition of Venetus A, *Iliad* 6
+- revision of *Iliad* edition of Venetus A, *Iliad* 6 (hmteditors/iliad6 team, for 2014-2 release)
 
 - add personal and place name tags to Venetus A *Iliad* texts of
     - *Iliad* 1
