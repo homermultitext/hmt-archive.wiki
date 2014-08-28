@@ -3,7 +3,7 @@ Checklists of tasks for project editors.
  
 ## Cataloging images
 
-- Compile list of differences between on-file PTIFFs and cataloged images (e.g., Upsilon 1.1 detail shots).  Assign blocks of uncataloged imges.
+- Compile list of differences between on-file PTIFFs and cataloged images (e.g., Upsilon 1.1 detail shots).  Assign blocks of uncataloged images to teams in [hmt-editors](http://hmteditors.github.io/).
 
 ## Creating codex models
 
