@@ -1,0 +1,33 @@
+Checklists of tasks for project editors.
+
+ 
+## Cataloging images
+
+- Compile list of differences between on-file PTIFFs and cataloged images (e.g., Upsilon 1.1 detail shots).  Assign blocks of uncataloged imges.
+
+## Creating codex models
+
+Create basic model for
+
+- Geneva 44
+- Bodmer 85
+- Leiden VGF 64
+
+
+Check for front and back matter in
+
+- Geneva 44
+- Leiden VGF 64
+
+## Making model browsable by *Iliad* line
+
+
+1. complete indexing of *Iliad* lines in Upsilon 1.1
+2. index Omega 1.12
+3. index Geneva 44
+4. index Bodmer 85
+5. index Leiden VGF 64
+
+## Editing texts
+
+- 
