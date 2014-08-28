@@ -1,4 +1,4 @@
-Checklists of tasks for project editors.
+Checklists of tasks for project editors, to be annotated with assignments to editorial teams.
 
  
 ## Cataloging images
