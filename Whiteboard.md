@@ -28,6 +28,12 @@ Check for front and back matter in
 4. index Bodmer 85
 5. index Leiden VGF 64
 
+## Making layout analyzable
+
+- complete page RoI for Venetus A
+- complete *Iliad* block RoI for Venetus A
+
+
 ## Editing texts
 
 - 
