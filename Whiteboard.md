@@ -40,4 +40,8 @@ Check for front and back matter in
 
 ## Editing texts
 
-- 
+In addition to editing new material, the following material needs to be validated
+against current standards:
+
+- work on Esc. Υ 1.1, *Iliad* 2-3
+- work on Venetus A, *Iliad* 1-9
