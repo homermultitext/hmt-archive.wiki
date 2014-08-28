@@ -7,11 +7,14 @@ Checklists of tasks for project editors.
 
 ## Creating codex models
 
+See also [timetable of planned releases](https://github.com/homermultitext/hmt-archive/wiki/Codex-models) for codex models.
+
 Create basic model for
 
 - Geneva 44
 - Bodmer 85
 - Leiden VGF 64
+- Bankes papyrus
 
 
 Check for front and back matter in
@@ -27,6 +30,7 @@ Check for front and back matter in
 3. index Geneva 44
 4. index Bodmer 85
 5. index Leiden VGF 64
+6. index Bankes papyrus
 
 ## Making layout analyzable
 
