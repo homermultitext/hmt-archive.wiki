@@ -1,6 +1,6 @@
 ## Status of work on codex models
 
-| Codex | Model verified |  Lines indexed |  Expected release |  
+| Codex | Full model verified |  Lines indexed |  Expected release |  
 |  ------	| ------	| ------	| ------	|  
 | Ven.A. | yes | all |  2014-2 |
 | Ven.B. | yes | all |  2014-2 | 
