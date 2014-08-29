@@ -70,6 +70,8 @@ This is a list of RDF verbs used in the CITE/CTS Infrastructure, as developed fo
 | http://www.homermultitext.org/dse/rdf/illustrates | An image or region of an image (CITE URN for a CITE Image object) illustrates an object (any URN) |
 | http://www.homermultitext.org/dse/rdf/occursInText | Maps an analysis (any URN) to a passage of text (CTS URN)
 | http://www.homermultitext.org/dse/rdf/analyzedAs | Maps a passage of text (CTS URN) to an analysis (any URN) |
+| http://www.homermultitext.org/hmt/rdf/hasDefaultImage | Should be in `dse:`  |
+| http://www.homermultitext.org/hmt/rdf/isDefaultImage | Should be in `dse:` |
 
 ### Additions to CITE Verbs
 
@@ -103,8 +105,6 @@ These verbs capture the OHCO2 characterisics of texts.
 |------|--------|
 | http://www.homermultitext.org/hmt/rdf/commentsOn | The relationship between scholia and text  |
 | http://www.homermultitext.org/hmt/rdf/commentedOnBy | The relationship between text and scholia |
-| http://www.homermultitext.org/hmt/rdf/hasDefaultImage | Should be in `dse:`  |
-| http://www.homermultitext.org/hmt/rdf/isDefaultImage | Should be in `dse:` |
 | http://www.homermultitext.org/hmt/rdf/editStatus | Editorial status of a text-bearing surface (the units by which the HMT collaborators edit)  |
 | http://www.homermultitext.org/hmt/rdf/statusOf | The inverse of `hmt:editStatus`   |
 | http://www.homermultitext.org/hmt/rdf/path | Specific to the HMT implementation of CITE Image Collections, expresses the path (local to a server) to binary image files  |
