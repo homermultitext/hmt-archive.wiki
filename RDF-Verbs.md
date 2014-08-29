@@ -54,6 +54,13 @@ This is a list of RDF verbs used in the CITE/CTS Infrastructure, as developed fo
 | http://www.homermultitext.org/cite/rdf/hasExtendedRef | Identifies the relationship of a CITE Collection URN to the same URN with an extended reference |
 | http://www.homermultitext.org/cite/rdf/isExtendedRef | Identifies the relationship of a CITE Collection URN with an extended reference to that URN without the extended reference. |
 
+### Planned additions to CITE Verbs
+
+- The relationship of a collection (and all of its objects) to another collection. E.g. _folios_ to _codex_ , where every member of Folios implicitly has the properties of an object in Codex. 
+
+| Verb | Comment|
+|------|--------|
+|      |        |
 
 ## DSE Namespace
 
@@ -68,13 +75,7 @@ This is a list of RDF verbs used in the CITE/CTS Infrastructure, as developed fo
 | http://www.homermultitext.org/hmt/rdf/hasDefaultImage | Should be in `dse:`  |
 | http://www.homermultitext.org/hmt/rdf/isDefaultImage | Should be in `dse:` |
 
-### Additions to CITE Verbs
 
-- The relationship of a collection (and all of its objects) to another collection. E.g. _folios_ to _codex_ , where every member of Folios implicitly has the properties of an object in Codex. 
-
-| Verb | Comment|
-|------|--------|
-|      |        |
 
 ## CTS Namespace
 
