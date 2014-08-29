@@ -39,6 +39,16 @@ Check for front and back matter in
 - complete page RoI for Venetus A
 - complete *Iliad* block RoI for Venetus A
 
+## Indexing *Iliad* lines to image
+
+We need to back track to get individual lines of the *Iliad* indexed
+for the following sections of Venetus A:
+
+- *Iliad* 1
+- *Iliad* 2
+- *Iliad* 3
+- *Iliad* 6
+
 
 ## Editing texts
 
