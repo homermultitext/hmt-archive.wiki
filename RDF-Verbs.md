@@ -64,12 +64,12 @@ This is a list of RDF verbs used in the CITE/CTS Infrastructure, as developed fo
 
 | Verb | Comment|
 |------|--------|
-| http://www.homermultitext.org/cite/rdf/appearsOn |  |
-| http://www.homermultitext.org/cite/rdf/hasOnIt |  |
-| http://www.homermultitext.org/cite/rdf/illustratedBy |  |
-| http://www.homermultitext.org/cite/rdf/illustrates |  |
-| dse:occursInText | Maps an analysis to a passage of text (CTSURN)
-| dse:analyzedAs | Maps a passage of text to an analysis |
+| http://www.homermultitext.org/dse/rdf/appearsOn |  |
+| http://www.homermultitext.org/dse/rdf/hasOnIt |  |
+| http://www.homermultitext.org/dse/rdf/illustratedBy |  |
+| http://www.homermultitext.org/dse/rdf/illustrates |  |
+| http://www.homermultitext.org/dse/rdf/occursInText | Maps an analysis (any URN) to a passage of text (CTS URN)
+| http://www.homermultitext.org/dse/rdf/analyzedAs | Maps a passage of text (CTS URN) to an analysis (any URN) |
 
 ### Additions to CITE Verbs
 
