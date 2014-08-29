@@ -64,10 +64,10 @@ This is a list of RDF verbs used in the CITE/CTS Infrastructure, as developed fo
 
 | Verb | Comment|
 |------|--------|
-| http://www.homermultitext.org/dse/rdf/appearsOn |  |
-| http://www.homermultitext.org/dse/rdf/hasOnIt |  |
-| http://www.homermultitext.org/dse/rdf/illustratedBy |  |
-| http://www.homermultitext.org/dse/rdf/illustrates |  |
+| http://www.homermultitext.org/dse/rdf/appearsOn | An object (any URN) appears on a physical surface (CITE URN) |
+| http://www.homermultitext.org/dse/rdf/hasOnIt | A physical surface (CITE URN) has an object (any URN) on it |
+| http://www.homermultitext.org/dse/rdf/illustratedBy | An object (any URN) is illustrated by an image or region of an image (CITE URN for a CITE Image object) |
+| http://www.homermultitext.org/dse/rdf/illustrates | An image or region of an image (CITE URN for a CITE Image object) illustrates an object (any URN) |
 | http://www.homermultitext.org/dse/rdf/occursInText | Maps an analysis (any URN) to a passage of text (CTS URN)
 | http://www.homermultitext.org/dse/rdf/analyzedAs | Maps a passage of text (CTS URN) to an analysis (any URN) |
 
@@ -85,7 +85,7 @@ These verbs capture the OHCO2 characterisics of texts.
 
 | Verb | Comment|
 |------|--------|
-| http://www.homermultitext.org/cts/rdf/abbreviatedBy |  |
+| http://www.homermultitext.org/cts/rdf/abbreviatedBy | Maps an XML namespace to an abbreviation |
 | http://www.homermultitext.org/cts/rdf/belongsTo |  |
 | http://www.homermultitext.org/cts/rdf/citationDepth |  |
 | http://www.homermultitext.org/cts/rdf/containedBy |  |
