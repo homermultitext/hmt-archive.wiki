@@ -47,11 +47,6 @@ This is a list of RDF verbs used in the CITE/CTS Infrastructure, as developed fo
 | http://www.homermultitext.org/cite/rdf/possesses | Describes the relationship between a CITE Collection and its member-object  |
 | http://www.homermultitext.org/cite/rdf/inherits | The subject is a CITE Collection object that inherits all of the properties of the object (another CITE Collection object) | 
 | http://www.homermultitext.org/cite/rdf/isInheritedBy | All of the properties of the subject (a CITE Collection object) are inherited by the object of this verb (another CITE Collection Object |
-| http://www.homermultitext.org/cite/rdf/inherits | The subject is a CITE Collection object that inherits all of the properties of the object (another CITE Collection object) | 
-
-
-| Verb | Comment|
-|------|--------|
 | http://www.homermultitext.org/cite/rdf/belongsTo | Expresses the relationshp between an object in a CITE Collection and the CITE Collection |
 | http://www.homermultitext.org/cite/rdf/ordered | Appears on every CITE object. Review?  |
 | http://www.homermultitext.org/cite/rdf/prev | The URN value of the previous object in an ordered CITE Collection |
