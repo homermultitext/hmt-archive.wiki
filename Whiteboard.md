@@ -44,9 +44,9 @@ Check for front and back matter in
 We need to back track to get individual lines of the *Iliad* indexed
 for the following sections of Venetus A:
 
-- *Iliad* 1
-- *Iliad* 2
-- *Iliad* 3
+- *Iliad* 1:  Brian and Andrew
+- *Iliad* 2:  Brian and Melody
+- *Iliad* 3:  Nik and Charlie
 - *Iliad* 6
 
 
