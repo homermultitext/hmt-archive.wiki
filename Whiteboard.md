@@ -1,6 +1,7 @@
-Checklists of tasks for project editors, to be annotated with assignments to editorial teams.
+This list is highly incomplete.  Manual checklist should be replaced as far as possible with output of automated validation.
 
- 
+
+
 ## Cataloging images
 
 - check status of Bodmer 85 ?
