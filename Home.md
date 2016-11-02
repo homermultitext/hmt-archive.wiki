@@ -1,6 +1,11 @@
 This wiki is for notes and questions about the development of hmt-archive.
 
-In 2014, some of the main questions revolve around the fact that the Homer Multitext project first began working on a diplomatic edition of the Venetus A manuscript in 2010, and since then our editorial policy and supporting infrastructure (both technical and organiational) have evolved extensively.
+In 2016, we are preparing for a major update to the publicly released versions of the HMT archive that are published as nexus artifacts on the HMT project artifact repository at http://beta.hpcc.uh.edu/nexus.
+
+Our goals are:
+
+1. Release approximately 1/4 million words of Greek text from our edition of material covering 17 books of the *Iliad* in the Venetus A manuscript, integrated in a single RDF graph compliant with the expectations of the CITE architecture's cite servlet, version 2.
+2. Continue iterative validation and updating of work edited before the current full suite of validation standards was defined.  (Since we first began working on a diplomatic edition of the Venetus A manuscript in 2010,  our editorial policy and  our technical and organizational infrastructure have evolved extensively.)
 
 
 ## Background ##
