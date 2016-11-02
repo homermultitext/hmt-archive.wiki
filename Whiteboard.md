@@ -9,9 +9,7 @@ Checklists of tasks for project editors, to be annotated with assignments to edi
 
 ## Creating codex models
 
-See also [timetable of planned releases](https://github.com/homermultitext/hmt-archive/wiki/Codex-models) for codex models.
-
-Create basic model for
+Create basic DSE model for
 
 - Geneva 44
 - Bodmer 85
@@ -41,29 +39,4 @@ Check for front and back matter in
 
 ## Indexing *Iliad* lines to image
 
-We need to back track to get individual lines of the *Iliad* indexed
-for the following sections of Venetus A:
-
-- *Iliad* 1:  Brian and Andrew
-- *Iliad* 2:  Brian and Melody
-- *Iliad* 3:  Nik and Charlie
-- *Iliad* 6
-
-
-## Editing texts
-
-In addition to editing new material, the following material needs to be validated
-against current standards.
-
-Immediate pass:
-
-- revision of *Iliad* edition of Venetus A, *Iliad* 6 (hmteditors/iliad6 team, for 2014-2 release)
-
-- add personal and place name tags to Venetus A *Iliad* texts of
-    - *Iliad* 5 (one of HC editing teams)
-
-
-Run current HMT-MOM validation against:
-
-- all work on Venetus A, *Iliad* 1-9
-- all work on Esc. Υ 1.1, *Iliad* 2-3
+We need to verify that this is complete for the Venetus A.
