@@ -1,4 +1,4 @@
-**This page needs to be compared to and updated against the current RDF vocabulary of the CITE architecture.**
+**Nov 2016:  This page needs to be compared to and updated against the current RDF vocabulary of the CITE architecture.**
 
 # RDF Vocabulary of the Homer Multitext
 
