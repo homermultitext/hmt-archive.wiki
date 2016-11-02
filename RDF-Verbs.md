@@ -1,3 +1,5 @@
+**This page needs to be compared to and updated against the current RDF vocabulary of the CITE architecture.**
+
 # RDF Vocabulary of the Homer Multitext
 
 This is a list of RDF verbs used in the CITE/CTS Infrastructure, as developed for and implemented by the Homer Multitext.
