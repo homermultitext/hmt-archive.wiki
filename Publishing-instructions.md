@@ -25,7 +25,7 @@ The `name` property is a human-readable string.  The `urn` property uniquely def
 For example, `2019_1_rc2` is the correct identifier for release candidate 2 of release 1 of 2019.  **NB**:  this value should match the version identifier you used in the `library.cex` file in step 1. 
 
 
-**4**.  The `rc` function will generate a single CEX file, then try to load the generated CEX as a CITE library.  If it loads successfully, you should commit and push the newly created file.  It will be in the `release-candidates` directory, and named `hmt-YEAR_RELEASE_rcCANDIDATE.cex`.
+**4**.  The `rc` function will generate a single CEX file, then try to load the generated CEX as a CITE library.  If it loads successfully, you should commit and push the newly created file.  It will be in the `release-candidates` directory, and will be named `hmt-YEAR_RELEASE_rcCANDIDATE.cex`.
 
 **NB**:  when `rc` loads the CEX as a CITE library, it will display messages about non-fatal errors detected in the CEX.  These errors are collected and used as the source for human-readable reports in the final release publication process. Release candidates are defined as "valid CITE libraries," and do not need to be rejected because of these errors in higher-order validation.
 
