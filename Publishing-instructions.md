@@ -27,7 +27,7 @@ For example, `2019_1_rc2` is the correct identifier for release candidate 2 of r
 
 **4**.  The `rc` function will generate a single CEX file, then try to load the generated CEX as a CITE library.  If it loads successfully, you should commit and push the newly created file.  It will be in the `release-candidates` directory, and will be named `hmt-YEAR_RELEASE_rcCANDIDATE.cex`.
 
-**NB**:  when `rc` loads the CEX as a CITE library, it will display messages about non-fatal errors detected in the CEX.  These errors are collected and used as the source for human-readable reports in the final release publication process. Release candidates are defined as "valid CITE libraries," and do not need to be rejected because of these errors in higher-order validation.
+>**NB**:  when `rc` loads the CEX as a CITE library, it will display messages about non-fatal errors detected in the CEX.  These errors are collected and used as the source for human-readable reports in the final release publication process. Release candidates are defined as "valid CITE libraries," and do not need to be rejected because of these errors in higher-order validation.
 
 **5**: document the release by updating the repository's `README.md` file with the new release-candidate version, and by editing `release-candidates/README.md` with a one-line summary of what's new in this release candidate.
 
